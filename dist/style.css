@@ -73,3 +73,6 @@
 .flip:focus-visible { outline: 3px solid var(--red); outline-offset: 5px; }
 .deezer-listen { display: block; text-decoration: none; text-align: center; }
 .deezer-listen:hover { background: var(--ink); }
+.front { pointer-events: none; }
+.flip.revealed .front { pointer-events: auto; }
+.flip.revealed .back { pointer-events: none; }
